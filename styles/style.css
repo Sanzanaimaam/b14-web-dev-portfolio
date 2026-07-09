@@ -1,0 +1,97 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+.cmn-button{
+    background-color: #FD6E0A;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+.contact-button{
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 2px solid;
+    cursor: pointer;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 12px 0px;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+}
+.logo{
+    font-weight: bold;
+}
+.logo-r{
+    color: #FD6E0A;
+}
+.hero-parent{
+    padding: 150px 0px 0px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 80px;
+    margin-top: 12px;
+}
+.hero-left-p1{
+    font-size: 45px;
+    font-weight: 600px;
+}
+.hero-left-button-div{
+    margin-top: 12px;
+}
+header{
+    background-color: #FFF8F3;
+    background-image: url(../images/header_bg.png), url(../images/developer.png);
+    background-repeat: no-repeat;
+    background-position: bottom right, left;
+    
+}
+.about-parent{
+    background-color: #FFF8F3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+
+}
+.about-parent p{
+    margin: 10px 0;
+}
+.about-parent-box{
+    display: flex;
+    justify-content: space-between;
+    margin: 80px;
+}
