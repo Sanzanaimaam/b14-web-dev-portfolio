@@ -95,3 +95,61 @@ header{
     justify-content: space-between;
     margin: 80px;
 }
+.what-ido-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-ido-card-container{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.what-ido-card{
+    border: 2px solid #FD6E0A;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: left;
+}
+.what-ido-card h3{
+    margin: 10px 0;
+}
+.my-amazing-parent{
+    text-align: center;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 20px;
+    grid-auto-rows: 250px;
+    grid-template-areas: 
+    "one two three"
+    "four two six"
+    "four five six";
+
+}
+.gallery img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+.b1{
+    grid-area: one;
+}
+.b2{
+    grid-area: two;
+}
+.b3{
+    grid-area: three;
+}
+.b4{
+    grid-area: four;
+}
+.b5{
+    grid-area: five;
+}
+.b6{
+    grid-area: six;
+}
